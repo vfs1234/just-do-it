@@ -1,0 +1,17 @@
+{
+    "name": "just-do-it",
+    "version": "1.0.0",
+    "description": "Makes AI genuinely proactive: verify before claiming done, do what you can instead of asking the user, fix related issues you notice, exhaust options before giving up. No corporate jargon, just better work habits.",
+    "author": {
+        "name": "raf"
+    },
+    "repository": "",
+    "license": "MIT",
+    "keywords": [
+        "proactive",
+        "verification",
+        "self-driven",
+        "no-jargon",
+        "exhaustive-debugging"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+  "description": "just-do-it hooks: detect consecutive failures, remind to switch approach",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/failure-detector.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
